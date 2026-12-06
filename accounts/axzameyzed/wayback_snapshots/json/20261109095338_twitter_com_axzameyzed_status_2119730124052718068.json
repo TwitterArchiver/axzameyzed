@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053360211948109826",
+    "conversation_id": "2119730124052718068",
+    "created_at": "2026-11-09T09:53:38.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T10:53:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119730124052718068"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/axzameyzed/sta…",
+          "end": 100,
+          "expanded_url": "https://twitter.com/axzameyzed/status/2119727920608674289",
+          "start": 77,
+          "url": "https://t.co/0WW8UbS1CT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119730124052718068",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119727920608674289",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "点赞评论转发原帖（不是这个）抽三份：\n一瓶凝胶+2片50色\n非偏远地区包邮\n周五晚八点开奖（这次我一定会记住的😭）\n（内心：我真的有只装1瓶的箱子吗🤔） https://t.co/0WW8UbS1CT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119727911112671232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrJTepaAAA-JPV.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053360211948109826",
+        "conversation_id": "2119730124052718068",
+        "created_at": "2026-11-09T09:53:38.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:53:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119730124052718068"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/axzameyzed/sta…",
+              "end": 100,
+              "expanded_url": "https://twitter.com/axzameyzed/status/2119727920608674289",
+              "start": 77,
+              "url": "https://t.co/0WW8UbS1CT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119730124052718068",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119727920608674289",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "点赞评论转发原帖（不是这个）抽三份：\n一瓶凝胶+2片50色\n非偏远地区包邮\n周五晚八点开奖（这次我一定会记住的😭）\n（内心：我真的有只装1瓶的箱子吗🤔） https://t.co/0WW8UbS1CT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119727911112671232"
+          ]
+        },
+        "author_id": "2053360211948109826",
+        "conversation_id": "2119727920608674289",
+        "created_at": "2026-11-09T09:44:53.000Z",
+        "display_text_range": [
+          0,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:44:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119727920608674289"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AlBU8GsERv",
+              "end": 186,
+              "expanded_url": "https://x.com/axzameyzed/status/2119727920608674289/photo/1",
+              "media_key": "3_2119727911112671232",
+              "start": 163,
+              "url": "https://t.co/AlBU8GsERv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119727920608674289",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119727911112671232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "正式开售2倍雌二醇凝胶\n50g/瓶 32HKD(约人民币27.5元)\n两瓶起包邮(偏远地区补差价)\n交期：一般1-3天\n注意：非传统卡波姆凝胶！！！\n保质期：3-6个月\n单瓶可用预计20-25天\n支持定制浓度\n联系方式：主页tg双向机器人(没回复可以多发几条/评论区说一声)、X私信\n免责：仅实验分析用途\n更多问题可私信询问 https://t.co/AlBU8GsERv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:23:30.000Z",
+        "description": "高二物化生不想读｜前信息竞赛之AI大手子｜mtx｜私信互fo｜张臂以爱拥世人，惟愿温润暖乾坤｜愿我们都能带着温柔走很远很远(๑•̀ㅂ•́)و✧｜宝宝 @RhenCloud_ ｜项目组 @TeamTransmtf @TransCircleOrg｜好姐姐 @Kiss_light233 @tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 75,
+                "username": "RhenCloud_"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "TeamTransmtf"
+              },
+              {
+                "end": 121,
+                "start": 106,
+                "username": "TransCircleOrg"
+              },
+              {
+                "end": 140,
+                "start": 126,
+                "username": "Kiss_light233"
+              },
+              {
+                "end": 156,
+                "start": 141,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mxyzcdb_chatbot",
+                "end": 23,
+                "expanded_url": "https://t.me/mxyzcdb_chatbot",
+                "start": 0,
+                "url": "https://t.co/8ZdFS8B1o9"
+              }
+            ]
+          }
+        },
+        "id": "2053360211948109826",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2119730124052718068",
+        "name": "翅翅膀喵喵喵喵喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053360211948109826/1787897046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 248,
+          "like_count": 6812,
+          "listed_count": 1,
+          "media_count": 372,
+          "tweet_count": 2592
+        },
+        "url": "https://t.co/8ZdFS8B1o9",
+        "username": "axzameyzed",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

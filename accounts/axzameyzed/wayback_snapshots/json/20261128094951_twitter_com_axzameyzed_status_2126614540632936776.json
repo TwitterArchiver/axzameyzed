@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053360211948109826",
+    "conversation_id": "2126586390339023213",
+    "created_at": "2026-11-28T09:49:51.000Z",
+    "display_text_range": [
+      9,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T10:49:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126614540632936776"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1053998931640610818",
+          "start": 0,
+          "username": "0xmason"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126614540632936776",
+    "in_reply_to_user_id": "1053998931640610818",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126586390339023213",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0xmason Wise香港的那个账户显示的是姓在后名在前但是实际上支付的时候要姓在前名在后不然就match不上，此外如果刚开始设置成中文了直接找客服，然后说自己没有护照就可以直接按照姓名拼音改"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1199,
+        "media_key": "3_2126542796630695936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYL_aBjWoAAuin2.jpg",
+        "width": 707
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2126542796626534401",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYL_aBiXIAEuP46.jpg",
+        "width": 900
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053360211948109826",
+        "conversation_id": "2126586390339023213",
+        "created_at": "2026-11-28T09:49:51.000Z",
+        "display_text_range": [
+          9,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:49:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126614540632936776"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1053998931640610818",
+              "start": 0,
+              "username": "0xmason"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126614540632936776",
+        "in_reply_to_user_id": "1053998931640610818",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126586390339023213",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0xmason Wise香港的那个账户显示的是姓在后名在前但是实际上支付的时候要姓在前名在后不然就match不上，此外如果刚开始设置成中文了直接找客服，然后说自己没有护照就可以直接按照姓名拼音改"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126542796630695936",
+            "3_2126542796626534401"
+          ]
+        },
+        "author_id": "1053998931640610818",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126586390339023213",
+        "created_at": "2026-11-28T07:58:00.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126586390339023213"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mxbVukdWoi",
+              "end": 174,
+              "expanded_url": "https://x.com/0xmason/status/2126586390339023213/photo/1",
+              "media_key": "3_2126542796630695936",
+              "start": 151,
+              "url": "https://t.co/mxbVukdWoi"
+            },
+            {
+              "display_url": "pic.x.com/mxbVukdWoi",
+              "end": 174,
+              "expanded_url": "https://x.com/0xmason/status/2126586390339023213/photo/2",
+              "media_key": "3_2126542796626534401",
+              "start": 151,
+              "url": "https://t.co/mxbVukdWoi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126586390339023213",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126542796630695936"
+          },
+          {
+            "media_key": "3_2126542796626534401"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 3009,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Wise 让你名字跟证件完全一致\n\n身份证上可是汉字啊，这不就是欺负老实人吗🤡\n\n昨天评论区就栽了一个，照着填了汉字，港卡打钱进去直接被退回\n\n说是发了 5 封邮件，Wise 理都不理！！！\n\n我也是身份证开的，名字填的就是拼音，KYC 照样过\n\n剩下的坑全在第二张图里，注册前存下来，对着填就完事了 https://t.co/mxbVukdWoi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:23:30.000Z",
+        "description": "高二物化生不想读｜前信息竞赛之AI大手子｜mtx｜私信互fo｜张臂以爱拥世人，惟愿温润暖乾坤｜愿我们都能带着温柔走很远很远(๑•̀ㅂ•́)و✧｜宝宝 @RhenCloud_ ｜项目组 @TeamTransmtf @TransCircleOrg｜好姐姐 @Kiss_light233 @tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 75,
+                "username": "RhenCloud_"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "TeamTransmtf"
+              },
+              {
+                "end": 121,
+                "start": 106,
+                "username": "TransCircleOrg"
+              },
+              {
+                "end": 140,
+                "start": 126,
+                "username": "Kiss_light233"
+              },
+              {
+                "end": 156,
+                "start": 141,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mxyzcdb_chatbot",
+                "end": 23,
+                "expanded_url": "https://t.me/mxyzcdb_chatbot",
+                "start": 0,
+                "url": "https://t.co/8ZdFS8B1o9"
+              }
+            ]
+          }
+        },
+        "id": "2053360211948109826",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126614540632936776",
+        "name": "翅翅膀喵喵喵喵喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053360211948109826/1787897046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 253,
+          "like_count": 7068,
+          "listed_count": 1,
+          "media_count": 386,
+          "tweet_count": 2667
+        },
+        "url": "https://t.co/8ZdFS8B1o9",
+        "username": "axzameyzed",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-21T13:18:22.000Z",
+        "description": "前产品经理｜现独立开发者，全职做 AI 产品\n手上在开的：\neSIM｜U 卡｜全球账户｜AI 订阅支付｜海外收款\nTG：https://t.co/JwBzw5LIf7\nTG群：https://t.co/BfMqgqQtok",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/mason_web3x",
+                "end": 83,
+                "expanded_url": "http://t.me/mason_web3x",
+                "start": 60,
+                "url": "https://t.co/JwBzw5LIf7"
+              },
+              {
+                "display_url": "t.me/masonweb3_talk",
+                "end": 111,
+                "expanded_url": "https://t.me/masonweb3_talk",
+                "start": 88,
+                "url": "https://t.co/BfMqgqQtok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "0xmason.com",
+                "end": 23,
+                "expanded_url": "http://0xmason.com",
+                "start": 0,
+                "url": "https://t.co/lJvBewPRnC"
+              }
+            ]
+          }
+        },
+        "id": "1053998931640610818",
+        "is_identity_verified": true,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2126613712723206356",
+        "name": "Mason",
+        "pinned_tweet_id": "2115825528984789408",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1053998931640610818/1788626911",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096279779062480896/ca6MLMmk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7346,
+          "following_count": 3028,
+          "like_count": 7830,
+          "listed_count": 30,
+          "media_count": 632,
+          "tweet_count": 7097
+        },
+        "url": "https://t.co/lJvBewPRnC",
+        "username": "0xmason",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

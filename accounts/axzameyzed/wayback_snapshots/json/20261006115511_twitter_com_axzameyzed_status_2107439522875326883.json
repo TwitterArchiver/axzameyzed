@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107439516063838208"
+      ]
+    },
+    "author_id": "2053360211948109826",
+    "conversation_id": "2107404230034362636",
+    "created_at": "2026-10-06T11:55:11.000Z",
+    "display_text_range": [
+      9,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T12:55:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107439522875326883"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2070767316229554176",
+          "start": 0,
+          "username": "Cafwwwww"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qyyd0jB2bk",
+          "end": 33,
+          "expanded_url": "https://x.com/axzameyzed/status/2107439522875326883/photo/1",
+          "media_key": "3_2107439516063838208",
+          "start": 10,
+          "url": "https://t.co/qyyd0jB2bk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107439522875326883",
+    "in_reply_to_user_id": "2070767316229554176",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2107439516063838208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107438708228272548",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cafwwwww https://t.co/qyyd0jB2bk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "3_2107439516063838208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8hEvybMAAlDYD.jpg",
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107439516063838208"
+          ]
+        },
+        "author_id": "2053360211948109826",
+        "conversation_id": "2107404230034362636",
+        "created_at": "2026-10-06T11:55:11.000Z",
+        "display_text_range": [
+          9,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:55:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107439522875326883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2070767316229554176",
+              "start": 0,
+              "username": "Cafwwwww"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qyyd0jB2bk",
+              "end": 33,
+              "expanded_url": "https://x.com/axzameyzed/status/2107439522875326883/photo/1",
+              "media_key": "3_2107439516063838208",
+              "start": 10,
+              "url": "https://t.co/qyyd0jB2bk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107439522875326883",
+        "in_reply_to_user_id": "2070767316229554176",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107439516063838208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107438708228272548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cafwwwww https://t.co/qyyd0jB2bk"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2070767316229554176",
+        "conversation_id": "2107404230034362636",
+        "created_at": "2026-10-06T11:51:57.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:51:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107438708228272548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2053360211948109826",
+              "start": 0,
+              "username": "axzameyzed"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107438708228272548",
+        "in_reply_to_user_id": "2053360211948109826",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107404230034362636",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@axzameyzed 🤔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:23:30.000Z",
+        "description": "高二物化生不想读｜前信息竞赛之AI大手子｜mtx｜私信互fo｜张臂以爱拥世人，惟愿温润暖乾坤｜愿我们都能带着温柔走很远很远(๑•̀ㅂ•́)و✧｜宝宝 @RhenCloud_ ｜项目组 @TeamTransmtf @TransCircleOrg｜好姐姐 @Kiss_light233 @tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 75,
+                "username": "RhenCloud_"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "TeamTransmtf"
+              },
+              {
+                "end": 121,
+                "start": 106,
+                "username": "TransCircleOrg"
+              },
+              {
+                "end": 140,
+                "start": 126,
+                "username": "Kiss_light233"
+              },
+              {
+                "end": 156,
+                "start": 141,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          }
+        },
+        "id": "2053360211948109826",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2107439522875326883",
+        "name": "翅翅膀喵喵喵喵喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053360211948109826/1787897046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 559,
+          "following_count": 253,
+          "like_count": 6307,
+          "listed_count": 1,
+          "media_count": 351,
+          "tweet_count": 2427
+        },
+        "url": "",
+        "username": "axzameyzed",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T07:14:17.000Z",
+        "description": "17 / 高三 / 上海 / mtf🏳️‍⚧️ / 全栈开发 / 中抑 / 音游 / 摄影 / 互fo私信喵\n老婆：@Xiaoyi_0324\n有凝胶卖",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 58,
+                "username": "Xiaoyi_0324"
+              }
+            ]
+          }
+        },
+        "id": "2070767316229554176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107438788872229056",
+        "name": "Cafwww🍥",
+        "pinned_tweet_id": "2101135428581728310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070767316229554176/1782556132",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070769559909629952/Wx-dX3JX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 801,
+          "following_count": 98,
+          "like_count": 3242,
+          "listed_count": 1,
+          "media_count": 126,
+          "tweet_count": 485
+        },
+        "url": "",
+        "username": "Cafwwwww",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

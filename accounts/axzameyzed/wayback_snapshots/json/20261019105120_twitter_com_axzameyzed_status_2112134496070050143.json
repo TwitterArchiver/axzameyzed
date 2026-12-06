@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053360211948109826",
+    "conversation_id": "2111871381780787359",
+    "created_at": "2026-10-19T10:51:20.000Z",
+    "display_text_range": [
+      19,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T11:51:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112134496070050143"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2028802782019596288",
+          "start": 0,
+          "username": "ciallowo"
+        },
+        {
+          "end": 18,
+          "id": "1818507519024939009",
+          "start": 10,
+          "username": "halinve"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112134496070050143",
+    "in_reply_to_user_id": "2028802782019596288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112132515477717144",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ciallowo @halinve 姐姐什么时候翻车姐姐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053360211948109826",
+        "conversation_id": "2111871381780787359",
+        "created_at": "2026-10-19T10:51:20.000Z",
+        "display_text_range": [
+          19,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:51:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112134496070050143"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2028802782019596288",
+              "start": 0,
+              "username": "ciallowo"
+            },
+            {
+              "end": 18,
+              "id": "1818507519024939009",
+              "start": 10,
+              "username": "halinve"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112134496070050143",
+        "in_reply_to_user_id": "2028802782019596288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112132515477717144",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ciallowo @halinve 姐姐什么时候翻车姐姐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2028802782019596288",
+        "conversation_id": "2111871381780787359",
+        "created_at": "2026-10-19T10:43:27.000Z",
+        "display_text_range": [
+          9,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:43:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112132515477717144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1818507519024939009",
+              "start": 0,
+              "username": "halinve"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112132515477717144",
+        "in_reply_to_user_id": "1818507519024939009",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111883032827429106",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@halinve o((&gt;ω&lt; ))o"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:23:30.000Z",
+        "description": "高二物化生不想读｜前信息竞赛之AI大手子｜mtx｜私信互fo｜张臂以爱拥世人，惟愿温润暖乾坤｜愿我们都能带着温柔走很远很远(๑•̀ㅂ•́)و✧｜宝宝 @RhenCloud_ ｜项目组 @TeamTransmtf @TransCircleOrg｜好姐姐 @Kiss_light233 @tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 75,
+                "username": "RhenCloud_"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "TeamTransmtf"
+              },
+              {
+                "end": 121,
+                "start": 106,
+                "username": "TransCircleOrg"
+              },
+              {
+                "end": 140,
+                "start": 126,
+                "username": "Kiss_light233"
+              },
+              {
+                "end": 156,
+                "start": 141,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          }
+        },
+        "id": "2053360211948109826",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2112134496070050143",
+        "name": "翅翅膀喵喵喵喵喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053360211948109826/1787897046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 252,
+          "like_count": 6464,
+          "listed_count": 1,
+          "media_count": 364,
+          "tweet_count": 2493
+        },
+        "url": "",
+        "username": "axzameyzed",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-03T12:01:07.000Z",
+        "description": "淡推中 此人神神秘秘可能有點病（？\n｜ISFP｜國/初三｜166 53｜生產日期：11/01/18｜泛性戀｜友跨非跨喵｜不割手手/od｜嘴笨笨滴｜zh-cn/zh-tw/en｜成分/私信回｜故鄉台灣｜現居大陸｜任何人稱代詞｜Nonpartisan&不鍵政…\n超小小群：https://t.co/mpBKDBgEgX",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/ciallonya",
+                "end": 157,
+                "expanded_url": "https://t.me/ciallonya",
+                "start": 134,
+                "url": "https://t.co/mpBKDBgEgX"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ciallovo.top/?utm_source=x.…",
+                "end": 23,
+                "expanded_url": "http://ciallovo.top/?utm_source=x.com",
+                "start": 0,
+                "url": "https://t.co/aHTursFZuM"
+              }
+            ]
+          }
+        },
+        "id": "2028802782019596288",
+        "is_identity_verified": true,
+        "location": "距離地球99兆米",
+        "most_recent_tweet_id": "2112132515477717144",
+        "name": "小霧喵🍡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2028802782019596288/1783530486",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058500600917295104/iRL6lP95_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 402,
+          "following_count": 618,
+          "like_count": 2547,
+          "listed_count": 1,
+          "media_count": 111,
+          "tweet_count": 797
+        },
+        "url": "https://t.co/aHTursFZuM",
+        "username": "ciallowo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-31T04:42:58.000Z",
+        "description": "这里是来自虚拟世界的猫猫小晗喵～\n以下信息都是虚拟的哦\n聊天群：978337257│12岁 136cm 36kg│希望不要尝试打探任何现实中的信息谢谢wu～平时大多在墙内活跃，自己不常用推，但是希望可以给大家带来温暖快乐呐。不开心都可以来找小晗www，小晗会陪着大家哒",
+        "id": "1818507519024939009",
+        "is_identity_verified": false,
+        "location": "冥河所圈画出来的孤岛",
+        "most_recent_tweet_id": "2111887990775849007",
+        "name": "晗零峰喵～",
+        "pinned_tweet_id": "2085435728134295725",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083236561018355712/YwuSmTkW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81,
+          "following_count": 280,
+          "like_count": 522,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 321
+        },
+        "url": "",
+        "username": "halinve",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

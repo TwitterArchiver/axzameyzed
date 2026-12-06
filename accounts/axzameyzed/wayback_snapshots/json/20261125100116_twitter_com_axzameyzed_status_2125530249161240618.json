@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053360211948109826",
+    "conversation_id": "2125441460816552091",
+    "created_at": "2026-11-25T10:01:16.000Z",
+    "display_text_range": [
+      16,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T11:01:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125530249161240618"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2002631807993581569",
+          "start": 0,
+          "username": "YOYOSAMA372185"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125530249161240618",
+    "in_reply_to_user_id": "2002631807993581569",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125529233766117785",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YOYOSAMA372185 你怎么跟广告bot一样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053360211948109826",
+        "conversation_id": "2125441460816552091",
+        "created_at": "2026-11-25T10:01:16.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:01:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125530249161240618"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2002631807993581569",
+              "start": 0,
+              "username": "YOYOSAMA372185"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125530249161240618",
+        "in_reply_to_user_id": "2002631807993581569",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125529233766117785",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YOYOSAMA372185 你怎么跟广告bot一样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2002631807993581569",
+        "conversation_id": "2125441460816552091",
+        "created_at": "2026-11-25T09:57:14.000Z",
+        "display_text_range": [
+          16,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:57:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125529233766117785"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1878846629178167296",
+              "start": 0,
+              "username": "VAlexanderYang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125529233766117785",
+        "in_reply_to_user_id": "1878846629178167296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125441460816552091",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VAlexanderYang 我帖子里那个机场的一些节点挺干净的可以自己测一下，但是不是万人骑就不知道了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:23:30.000Z",
+        "description": "高二物化生不想读｜前信息竞赛之AI大手子｜mtx｜私信互fo｜张臂以爱拥世人，惟愿温润暖乾坤｜愿我们都能带着温柔走很远很远(๑•̀ㅂ•́)و✧｜宝宝 @RhenCloud_ ｜项目组 @TeamTransmtf @TransCircleOrg｜好姐姐 @Kiss_light233 @tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 75,
+                "username": "RhenCloud_"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "TeamTransmtf"
+              },
+              {
+                "end": 121,
+                "start": 106,
+                "username": "TransCircleOrg"
+              },
+              {
+                "end": 140,
+                "start": 126,
+                "username": "Kiss_light233"
+              },
+              {
+                "end": 156,
+                "start": 141,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mxyzcdb_chatbot",
+                "end": 23,
+                "expanded_url": "https://t.me/mxyzcdb_chatbot",
+                "start": 0,
+                "url": "https://t.co/8ZdFS8B1o9"
+              }
+            ]
+          }
+        },
+        "id": "2053360211948109826",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125530249161240618",
+        "name": "翅翅膀喵喵喵喵喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053360211948109826/1787897046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 997,
+          "following_count": 254,
+          "like_count": 7032,
+          "listed_count": 1,
+          "media_count": 384,
+          "tweet_count": 2654
+        },
+        "url": "https://t.co/8ZdFS8B1o9",
+        "username": "axzameyzed",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T06:46:55.000Z",
+        "description": "我是一只猫娘（是/不是？/到底是还是不是）我会在各大帖子下面喵喵叫....喵喵喵!",
+        "id": "2002631807993581569",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125529233766117785",
+        "name": "YOYOSAMA",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043668896759336960/PmtCtUO6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 42,
+          "like_count": 53,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 241
+        },
+        "url": "",
+        "username": "YOYOSAMA372185",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-13T16:48:57.000Z",
+        "description": "🚀 分享的所有 VPN 均好用！\n👇 不会用、不好用、不懂的：\n⚠️ 都去私信我！没有跑路的！\n🇸🇬 🇬🇧 老杨全球飞、不是全球可飞 🇺🇸 🇨🇦",
+        "id": "1878846629178167296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125511128771920036",
+        "name": "老杨特靠谱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878846629178167296/1789044085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098020562018918400/rgB8M1Fp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9104,
+          "following_count": 2264,
+          "like_count": 2740,
+          "listed_count": 22,
+          "media_count": 612,
+          "tweet_count": 4607
+        },
+        "url": "",
+        "username": "VAlexanderYang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

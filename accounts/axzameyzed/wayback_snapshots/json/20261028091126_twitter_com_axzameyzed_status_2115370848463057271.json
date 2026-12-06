@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053360211948109826",
+    "conversation_id": "2115370848463057271",
+    "created_at": "2026-10-28T09:11:26.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T10:11:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115370848463057271"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/axzameyzed/sta…",
+          "end": 75,
+          "expanded_url": "https://twitter.com/axzameyzed/status/2078429402350936319",
+          "start": 52,
+          "url": "https://t.co/5yV4W85J1P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115370848463057271",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2078429402350936319",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "完蛋了我才发现我好像忘了这个了\n（好尴尬啊🥹）\n怎么办怎么办\n现在开奖有点诡异啊🤔\n怎么办怎么办怎么办 https://t.co/5yV4W85J1P"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2078429387977076736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HNgQhDEbMAAKM-d.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053360211948109826",
+        "conversation_id": "2115370848463057271",
+        "created_at": "2026-10-28T09:11:26.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:11:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115370848463057271"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/axzameyzed/sta…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/axzameyzed/status/2078429402350936319",
+              "start": 52,
+              "url": "https://t.co/5yV4W85J1P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115370848463057271",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2078429402350936319",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "完蛋了我才发现我好像忘了这个了\n（好尴尬啊🥹）\n怎么办怎么办\n现在开奖有点诡异啊🤔\n怎么办怎么办怎么办 https://t.co/5yV4W85J1P"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2078429387977076736"
+          ]
+        },
+        "author_id": "2053360211948109826",
+        "conversation_id": "2078429402350936319",
+        "created_at": "2026-07-18T10:39:19.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-07-18T11:39:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2078429402350936319"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mdxn8TL49E",
+              "end": 109,
+              "expanded_url": "https://x.com/axzameyzed/status/2078429402350936319/photo/1",
+              "media_key": "3_2078429387977076736",
+              "start": 86,
+              "url": "https://t.co/mdxn8TL49E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2078429402350936319",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2078429387977076736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 661,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "抽三套WAIC明信片周边（一套三张，如图）\n点赞权重+1，评论+2\n开奖时间待定（或许等我回家？）\n可能视参加人数增加奖品数量\n非偏远地区包邮\n最终解释权归我所有\n就这样 https://t.co/mdxn8TL49E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:23:30.000Z",
+        "description": "高二物化生不想读｜前信息竞赛之AI大手子｜mtx｜私信互fo｜张臂以爱拥世人，惟愿温润暖乾坤｜愿我们都能带着温柔走很远很远(๑•̀ㅂ•́)و✧｜宝宝 @RhenCloud_ ｜项目组 @TeamTransmtf @TransCircleOrg｜好姐姐 @Kiss_light233 @tingxinzhongyu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 75,
+                "username": "RhenCloud_"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "TeamTransmtf"
+              },
+              {
+                "end": 121,
+                "start": 106,
+                "username": "TransCircleOrg"
+              },
+              {
+                "end": 140,
+                "start": 126,
+                "username": "Kiss_light233"
+              },
+              {
+                "end": 156,
+                "start": 141,
+                "username": "tingxinzhongyu"
+              }
+            ]
+          }
+        },
+        "id": "2053360211948109826",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115370848463057271",
+        "name": "翅翅膀喵喵喵喵喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053360211948109826/1787897046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053360397344747522/puH99zAV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 855,
+          "following_count": 252,
+          "like_count": 6629,
+          "listed_count": 1,
+          "media_count": 369,
+          "tweet_count": 2549
+        },
+        "url": "",
+        "username": "axzameyzed",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
